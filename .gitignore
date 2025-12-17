@@ -1,0 +1,13 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# Env
+.env
+
+# Vector store
+vector_store/
+
+# Node
+node_modules/
